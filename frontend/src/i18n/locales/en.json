@@ -1,0 +1,13 @@
+{
+  "appName": "MedPulse AI",
+  "home": "Home",
+  "about": "About",
+  "services": "Services",
+  "contact": "Contact",
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+  "dashboard": "Dashboard",
+  "welcome": "Welcome to MedPulse AI",
+  "tagline": "Smarter healthcare and medicine access for everyone."
+}
